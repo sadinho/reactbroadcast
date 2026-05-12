@@ -22,7 +22,18 @@ cd "c:/Users/SADE_DESKTOP/OneDrive/Área de Trabalho/reactbroadcast/functions"
 npm install
 ```
 
-2. Set Firebase config in `web/src/firebase.ts` and set your project id in `.firebaserc`.
+2. Set Firebase config using environment variables in `web/.env` based on `web/.env.example` and set your project id in `.firebaserc`.
+
+Required environment variables:
+
+```powershell
+VITE_FIREBASE_API_KEY=...
+VITE_FIREBASE_AUTH_DOMAIN=...
+VITE_FIREBASE_PROJECT_ID=...
+VITE_FIREBASE_STORAGE_BUCKET=...
+VITE_FIREBASE_MESSAGING_SENDER_ID=...
+VITE_FIREBASE_APP_ID=...
+```
 
 3. Build web and deploy to Firebase Hosting + Functions:
 
