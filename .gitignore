@@ -1,0 +1,10 @@
+node_modules/
+web/node_modules/
+functions/node_modules/
+web/dist/
+functions/lib/
+.firebase/
+*.log
+.env
+.env.*
+reactbroadcast-firebase-adminsdk-fbsvc-058a86c3e1.json

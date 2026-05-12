@@ -1,0 +1,16 @@
+{
+  "name": "reactbroadcast",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "web",
+    "functions"
+  ],
+  "scripts": {
+    "install-workspaces": "npm install --workspaces",
+    "test": "npm --workspace web test",
+    "dev:web": "npm --workspace web run dev",
+    "build:web": "npm --workspace web run build",
+    "serve:functions": "npm --workspace functions run serve"
+  }
+}

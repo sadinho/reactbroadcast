@@ -1,0 +1,19 @@
+{
+  "name": "reactbroadcast-functions",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": "18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "serve": "firebase emulators:start --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.0",
+    "firebase-functions": "^4.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  }
+}
